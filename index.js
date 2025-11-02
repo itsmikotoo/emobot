@@ -8,7 +8,9 @@ async function main() {
   console.log('🤖 Starting Discord Emotion Validation Bot...');
   
   try {
+    console.log('🔐 Authenticating with Discord...');
     const client = await getDiscordClient();
+    console.log('✅ Successfully connected to Discord!');
     
     client.on('ready', () => {
       console.log(`✅ Bot is ready! Logged in as ${client.user.tag}`);

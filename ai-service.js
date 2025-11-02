@@ -77,17 +77,21 @@ export async function generateEmotionalResponse(userMessage, messageCount = 0) {
       model: "gemini-2.5-flash",
       config: {
         systemInstruction: systemPrompt,
-        temperature: 0.8,
       },
       contents: userMessage,
     });
 
+    const responseText = response.text || "Maaf, aku lagi bingung mau bilang apa. Coba cerita lagi?";
+    
+    console.log(`[AI] Generated ${style} response (${responseText.length} chars)`);
+
     return {
-      message: response.text || "Maaf, aku lagi bingung mau bilang apa. Coba cerita lagi?",
+      message: responseText,
       style: style
     };
   } catch (error) {
     console.error('Error generating AI response:', error);
+    console.error('Error details:', error.message);
     return {
       message: "Maaf ya, aku lagi error sebentar. Tapi aku di sini kok buat dengerin kamu.",
       style: 'error'

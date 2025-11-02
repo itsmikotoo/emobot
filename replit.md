@@ -29,9 +29,8 @@ Bot Discord untuk pelampiasan emosi dengan validasi AI yang realistis dan seimba
 - `rate-limiter.js` - User interaction tracking dan rate limiting
 
 ## Environment Variables
-- `GEMINI_API_KEY` - Google Gemini API key (tersedia di Replit Secrets)
-- `REPLIT_CONNECTORS_HOSTNAME` - Auto-provided oleh Replit
-- `REPL_IDENTITY` - Auto-provided oleh Replit
+- `DISCORD_BOT_TOKEN` - Discord bot token dari Developer Portal
+- `GEMINI_API_KEY` - Google Gemini API key (gratis dari aistudio.google.com)
 
 ## Cara Menggunakan Bot
 1. Invite bot ke Discord server Anda
@@ -42,7 +41,9 @@ Bot Discord untuk pelampiasan emosi dengan validasi AI yang realistis dan seimba
 ## Recent Changes
 - 2025-11-02: Initial setup dengan Gemini AI integration
 - 2025-11-02: Implementasi rate limiting dan anti-dependency features
-- 2025-11-02: Discord connector setup untuk authentication
+- 2025-11-02: Discord bot authentication dengan bot token
+- 2025-11-02: Fixed Gemini API call format untuk proper integration
+- 2025-11-02: Added comprehensive logging untuk AI responses
 
 ## User Preferences
 - Bahasa: Indonesia
